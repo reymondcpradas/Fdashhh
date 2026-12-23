@@ -1,0 +1,67 @@
+Dashboard review against Pradas_Penaflor.2 (4).docx
+Agusan del Sur | 2021–2025 observations and 2026–2030 projections
+
+All five retained study objectives have corresponding outputs.
+
+Trends
+Annual and S1/S2 tables and lines cover production (MT), harvested area
+(ha), yield (MT/ha) and provincial farmgate price (₱/kg). Municipal
+comparisons include area and production. The browser plots up to four
+municipalities at once. The tables cover all locations.
+
+Growth
+The same period a year earlier provides the denominator for percentage
+change. The first year has no prior observation. The harvest table lists
+each semester and annual production in MT. Annual yield divides total
+production by total harvested area.
+
+Correlations
+Pearson r compares production with the five study variables across years
+for each location. A separate table compares output with area and yield
+across locations within each year. Yield includes production, so their
+high correlation is partly mathematical. Provincial weather and price
+cannot explain differences in local exposure within a year.
+
+Five annual observations give area r = 0.6759, yield r = 0.9801,
+rainfall r = −0.8264 (p = 0.0845) and temperature r = 0.3612 (p = 0.5504).
+Neither weather result meets the two-sided 5% significance threshold.
+Monthly comparisons are exploratory. They cannot identify a causal effect
+or reconstruct harvest-day temperatures. Slopes describe changes in fitted
+production per 100 mm of rain or 1 °C, with no adjustment for land area,
+farm practices or other factors.
+
+Two results depend on the calculation. The reported annual price gives
+r = 0.2992. Averaging the semester prices gives Table 13's 0.2974.
+For 2025 these inputs are ₱14.9325/kg and ₱14.92/kg respectively.
+Averaging unrounded monthly temperatures gives r = 0.3612. Rounding each
+semester mean to two decimals before averaging reproduces 0.3634.
+The main analysis retains reported annual prices and temperature precision.
+
+Forecasts
+Ordinary least squares estimates a separate provincial linear trend for
+each indicator. The fitted production trend projects 414,520.90 MT in 2030.
+These projections depend on the continuation of a five-year trend.
+
+Model evaluation
+The production fit has R² = 0.6667, MAE = 13,543.88 MT and RMSE = 18,488.01 MT.
+R² describes historical variation explained. It is not forecast accuracy.
+The final-year holdout supplies only one out-of-sample test per indicator.
+
+Source limitation
+The manuscript flags conflicting Sibagat annual production cells.
+The dashboard uses the consolidated semester records. No independent
+authentication of these source figures was performed.
+
+Cross-check of the supplied workbook
+The HTML and Python results agreed across 225 location-period rows
+(15 geographic series including the province × five years × three periods),
+60 provincial weather months, the five provincial Pearson correlations and
+their two-sided p-values, and the four linear models, including historical
+metrics and 2026–2030 forecasts. The 225 rows include calculated aggregates.
+
+The HTML prediction interval now divides the squared time offset by the
+sum of squared year deviations, matching the Python implementation.
+For 2030 production the estimate is 414,520.90 MT. The approximate 95%
+prediction interval is 226,917.57 to 602,124.23 MT. Five observations
+provide limited information about future uncertainty. These checks verify
+calculation consistency, not independent accuracy of the source data.
